@@ -141,6 +141,14 @@ It directly produces well-formatted PDF articles for self-archiving or in other 
 
 [^1]: <https://quarto.org/>
 
+insert \> latex math \> display math
+
+$$
+s=cA^z \frac{(e-T)}{(e+t)} \sqrt{\pi} + \sum_{i=0}^{n}{i^2}
+$$ {#eq-arrhenius}
+
+insere (@eq-arrhenius)
+
 # Markdown {#markdown}
 
 Markdown is a very simple language for producing various types of documents: HTML, PDF, and Word among others.
